@@ -8,6 +8,10 @@ Este repo es la copia para el equipo. La plantilla se mantiene en el repo intern
 trae aquí cuando cambia: **no se mejora la plantilla desde aquí.** Cada propuesta se monta en
 una copia (ver `.claude/skills/crear-presentacion`).
 
+## Si te piden una propuesta
+
+Sigue `.claude/skills/crear-presentacion/SKILL.md` paso a paso, con `docs/instrucciones-propuesta.md`.
+
 ## Reglas de este repo
 
 - **Nada confidencial en git.** Briefs, precios, `.md` de propuesta y decks de marcas reales van

@@ -3,6 +3,16 @@
 La plantilla de deck de UR para montar propuestas de patrocinio, con una skill de Claude.
 Repo público: se clona sin cuenta ni permisos. Las propuestas que montes son confidenciales y no se suben nunca.
 
+## Para empezar
+
+Abre un Claude (Claude Code) o un Codex nuevo y pega esto:
+
+> Clona https://github.com/droods/ur-plantilla-propuestas, entra en la carpeta y sigue
+> `.claude/skills/crear-presentacion/SKILL.md` para montar una propuesta. Hazme las
+> preguntas del briefing de una en una.
+
+Nada más: el resto lo explica el propio repo.
+
 ## Qué hay
 
 | Carpeta | Qué es |
