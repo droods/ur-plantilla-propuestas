@@ -1,7 +1,7 @@
 # Plantilla de propuestas · Urban Roosters
 
 La plantilla de deck de UR para montar propuestas de patrocinio, con una skill de Claude.
-Repo privado y de uso interno.
+Repo público: se clona sin cuenta ni permisos. Las propuestas que montes son confidenciales y no se suben nunca.
 
 ## Qué hay
 
@@ -14,7 +14,7 @@ Repo privado y de uso interno.
 
 ## Instalar (una vez)
 
-Necesitas acceso al repo en GitHub, `git`, [Node](https://nodejs.org) y Claude Code
+Necesitas `git`, [Node](https://nodejs.org) y Claude Code
 (la app de escritorio, pestaña Code, o `claude` en la terminal).
 
 ```bash
