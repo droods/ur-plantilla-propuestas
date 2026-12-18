@@ -13,7 +13,7 @@ una copia (ver `.claude/skills/crear-presentacion`).
 - **Nada confidencial en git.** Briefs, precios, `.md` de propuesta y decks de marcas reales van
   en `propuestas/`, que está en `.gitignore`. Nunca se hace commit de ellos.
 - **Sin secretos.** Ni claves, ni tokens, ni `.dev.vars`. El inventario se consulta con la
-  sesión de cada persona en el dashboard (ver `consultar-activos`).
+  sesión de cada persona en el dashboard.
 - **No inventar datos.** Lo que falte va `[PENDIENTE: qué falta]` o `[entre corchetes]`.
 - Formato del contenido de una propuesta: `docs/instrucciones-propuesta.md`.
 

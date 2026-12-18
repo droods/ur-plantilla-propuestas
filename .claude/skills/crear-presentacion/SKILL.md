@@ -37,16 +37,39 @@ Lo que la persona no sepa queda como `[PENDIENTE: …]`. No insistas.
 
 ## 3. Activos libres
 
-**Antes de proponer ningún activo**, usa la skill `consultar-activos` con la liga o ligas del
-deal. Propón solo activos libres o con unidades disponibles. Lo «ofrecido» a otra marca se
-puede proponer, pero avísalo.
+No propongas activos vendidos. Pregunta a la persona si tiene acceso al dashboard:
 
-## 4. El `.md`
+- **Sí:** que abra `https://dashboard.urbanroosters.biz/inventario?liga=<id>` (`es`, `mx`, `ar`,
+  `cl`, `co`, `pe`) con su sesión. Lee la tabla si puedes abrirla en el navegador; si no, que te
+  diga qué sale como vendido. Solo lectura: no pulses nada que cambie datos.
+- **No:** pregúntale qué activos sabe que están vendidos y deja en la propuesta
+  `[PENDIENTE: confirmar disponibilidad con ventas]`.
+
+Lo «ofrecido» a otra marca se puede proponer, avisando. Nunca escribas emails, códigos ni
+claves por la persona.
+
+## 4. El `.md` y el forecast
 
 Crea `propuestas/<marca>-<pais>/` (minúsculas, sin tildes) y escribe ahí
 `propuesta-<marca>-<pais>.md` con el formato exacto del documento. Debajo, en el chat, las
-listas **Pendiente** y **Por validar**. Para la sección de forecast, usa la skill
-`forecast-impactos`. Enséñale el `.md` a la persona y espera su OK antes de seguir.
+listas **Pendiente** y **Por validar**.
+
+Forecast (slide 25), con datos de la temporada anterior:
+
+```bash
+node deck/tools/datos-temporada.mjs es   # las ligas del deal
+```
+
+- Base: impactos por jornada de la liga × jornadas contratadas. Es el techo, no la estimación.
+- Por activo: si la persona tiene la Calculadora del dashboard (`/calculadora?liga=<id>`),
+  `media por jornada × jornadas`, y earned media = `impactos / 1000 × CPM` de su plataforma.
+  Sin ese dato, `[PENDIENTE: impactos de <activo>]`: no lo inventes. Sin CPM, 12 €.
+- **Directa** = marca en pantalla o en el evento. **Indirecta** = contenido y redes.
+- **Garantizado** solo lo que la persona confirme que se firma; si no, `[PENDIENTE]`. Nunca
+  pases una estimación a garantizado.
+- Explica el método en 3 líneas en el pie de la slide.
+
+Enséñale el `.md` a la persona y espera su OK antes de seguir.
 
 ## 5. Del `.md` al deck
 
