@@ -1,0 +1,5 @@
+propuestas/
+.DS_Store
+.dev.vars*
+.env*
+*.pdf
